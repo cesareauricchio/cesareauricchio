@@ -5,6 +5,7 @@ Product Developer | Software Engineer | M.Sc. Computer Engineering Student
 Welcome to my GitHub! I am a software engineer based in Italy, specializing in scalable microservices, complex data architectures, and real-time visualization. Currently, I am a Software Developer at Ericsson while pursuing my Master's Degree in Computer Engineering at the Università degli studi di Salerno.
 
 Most of my major engineering work has been in closed-source enterprise environments, where I focus on system stability under heavy data loads and robust backend architectures.
+
 Tech Stack & Tools
 
     Languages: Java, JavaScript, Python, SQL
